@@ -74,7 +74,8 @@ const AuthPage = () => {
       <div className="w-full md:w-1/2 flex items-center justify-center p-8">
         <div className="w-full max-w-md">
           <div className="mb-8">
-            <Logo size="lg" />
+            <h1 className="text-2xl font-bold text-primary-500">Sign In</h1>
+            <p className="text-gray-500">Access your account</p>
           </div>
 
           <Tabs 
@@ -329,7 +330,7 @@ const AuthPage = () => {
         <div className="max-w-lg mx-auto">
           <div className="flex flex-col items-center mb-8">
             <Logo size="lg" className="text-white mb-4" />
-            <h1 className="text-4xl font-bold">Portal</h1>
+            <h1 className="text-4xl font-bold">NEC4 AfP Analyser</h1>
           </div>
           <h2 className="text-2xl font-semibold mb-4">Intelligent Commercial Management</h2>
           
