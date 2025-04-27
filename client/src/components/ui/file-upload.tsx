@@ -1,6 +1,6 @@
 import React, { useState, useRef } from "react";
 import { Button } from "@/components/ui/button";
-import { FileIcon, FolderIcon, UploadIcon, XIcon } from "lucide-react";
+import { File, Folder, Upload, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 interface FileUploadProps {
@@ -121,9 +121,9 @@ const FileUpload = ({
         {selectedFiles.length === 0 ? (
           <>
             {accept.includes("image") ? (
-              <FileIcon className="h-10 w-10 text-gray-400 mb-2" />
+              <File className="h-10 w-10 text-gray-400 mb-2" />
             ) : (
-              <FolderIcon className="h-10 w-10 text-gray-400 mb-2" />
+              <Folder className="h-10 w-10 text-gray-400 mb-2" />
             )}
             <p className="text-sm text-gray-500 text-center mb-2">
               Drag and drop {label.toLowerCase()} here
@@ -134,7 +134,7 @@ const FileUpload = ({
               size="sm"
               type="button"
             >
-              <UploadIcon className="h-4 w-4 mr-2" />
+              <Upload className="h-4 w-4 mr-2" />
               Browse Files
             </Button>
           </>
