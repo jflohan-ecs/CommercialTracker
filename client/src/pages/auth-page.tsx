@@ -56,10 +56,12 @@ const AuthPage = () => {
   });
 
   const onLoginSubmit = (data: LoginFormValues) => {
+    console.log("Login form submitted:", data);
     loginMutation.mutate(data);
   };
 
   const onRegisterSubmit = (data: RegisterFormValues) => {
+    console.log("Register form submitted:", data);
     registerMutation.mutate(data);
   };
 
