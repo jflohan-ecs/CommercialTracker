@@ -57,12 +57,22 @@ const AuthPage = () => {
 
   const onLoginSubmit = (data: LoginFormValues) => {
     console.log("Login form submitted:", data);
-    loginMutation.mutate(data);
+    loginMutation.mutate(data, {
+      onSuccess: () => {
+        console.log("Login mutation completed, manually redirecting to dashboard");
+        window.location.href = "/"; // Force a hard redirect to the root route
+      }
+    });
   };
 
   const onRegisterSubmit = (data: RegisterFormValues) => {
     console.log("Register form submitted:", data);
-    registerMutation.mutate(data);
+    registerMutation.mutate(data, {
+      onSuccess: () => {
+        console.log("Registration completed, manually redirecting to dashboard");
+        window.location.href = "/"; // Force a hard redirect to the root route
+      }
+    });
   };
 
   // Redirect if already logged in
