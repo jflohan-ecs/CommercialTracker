@@ -1,0 +1,114 @@
+Excellent — here is a professional technical backlog / task list you can give directly to your Replit developers to guide them clearly:
+
+⸻
+
+AFP Management App — Developer Task List
+
+⸻
+
+Phase 1: Core Setup and Supplier Upload Module
+
+Task No.	Task	Detail
+1.1	Set up project environment	Node.js backend (Express.js), React.js frontend, PostgreSQL database (Sequelize ORM)
+1.2	Implement User Authentication	JWT login system; Roles: Supplier / Client Admin; Password hashing (bcrypt)
+1.3	Create Supplier Upload Portal	Form for uploading AFP Summary (Excel), Transaction Report (Excel/CSV), and multiple evidence files (PDF/JPG)
+1.4	File Storage	Save files temporarily on Replit local storage (plan for AWS S3 integration later)
+1.5	Upload Validation	Basic checks: correct file types, readable formats; accept all files even with validation warnings
+1.6	Submission Metadata Storage	Record supplier ID, submission date, filenames into database
+
+
+
+⸻
+
+Phase 2: Data Parsing, Matching, and Validation Engine
+
+Task No.	Task	Detail
+2.1	Parse AFP Summary	Read uploaded Excel files; extract key fields (e.g., cost codes, values)
+2.2	Parse Transaction Report	Read uploaded Excel/CSV; capture line-item data into database
+2.3	Implement Matching Engine	Cross-validate AFP Summary against Transaction Report by matching amounts, cost codes, descriptions
+2.4	Evidence Matching	Link transaction lines with uploaded documents (based on filename reference or metadata)
+2.5	Exception Handling Module	Capture mismatches: Missing evidence, Value mismatches, Formatting errors
+
+
+
+⸻
+
+Phase 3: Client Review Dashboard and Exception Management
+
+Task No.	Task	Detail
+3.1	Build Client Dashboard UI	Table view: Supplier name, submission period, AFP value, validation flags, status
+3.2	Create Exception Review Interface	Table listing all validation issues; allow client to send clarification requests
+3.3	Clarification Workflow	Allow suppliers to respond to queries and upload additional documents if needed
+3.4	Audit Trail Logging	Record all actions (uploads, clarifications, approvals) with timestamps
+
+
+
+⸻
+
+Phase 4: Disallowed Cost Flagging and Notifications
+
+Task No.	Task	Detail
+4.1	Configure Disallowed Cost Rules	Based on cost code keywords, description triggers (e.g., “rework”, “finance charges”)
+4.2	Flag Suspicious Costs Automatically	Highlight these entries separately for client review
+4.3	Email Notifications	Send emails for: new submissions, clarification requests, approvals (use nodemailer)
+
+
+
+⸻
+
+Phase 5: Storage Scaling and Reporting (Future Enhancements)
+
+Task No.	Task	Detail
+5.1	Migrate Document Storage	Integrate AWS S3 for file storage (optional after MVP)
+5.2	Reporting Dashboards	Graphical KPIs (e.g., total AFP value processed, % matched, unresolved issues) using Chart.js or similar
+5.3	Archive Old Submissions	Move completed project submissions into cold storage/archive after project close-out
+
+
+
+⸻
+
+Development Principles to Follow
+	•	Accept all uploads — never reject supplier data; highlight issues separately.
+	•	Flag errors without blocking supplier progress.
+	•	Maintain full audit trails — every data change should be logged.
+	•	Security — Ensure file upload safety, input sanitization, and password security.
+	•	Scalability in mind — Cloud storage and database optimization after MVP is live.
+
+⸻
+
+Proposed Technical Stack (Recap)
+
+Layer	Tools
+Frontend	React.js, Axios, Bootstrap or TailwindCSS
+Backend	Node.js with Express.js
+Database	PostgreSQL (with Sequelize ORM)
+File Parsing	xlsx npm package
+Storage	Replit local → AWS S3 (later)
+Auth	JWT, bcrypt
+Notifications	nodemailer
+
+
+
+⸻
+
+Project Briefing Summary (for Replit Team)
+
+“Build a supplier portal for uploading monthly AFP submissions under NEC4 contracts, parsing and validating the data, matching evidence, highlighting missing/mismatched entries, and supporting exception management. The system must not reject submissions but flag non-compliances. It must provide a client dashboard for review, disallowed cost flagging, and an audit trail for commercial assurance.”
+
+⸻
+
+Optional Extras (if Replit has more capacity/time)
+	•	Dashboard with supplier performance metrics (submission quality over time)
+	•	Auto-export exception reports to PDF
+	•	Supplier onboarding guide inside the portal
+	•	Multi-language support if international suppliers involved
+
+⸻
+
+This gives Replit a crystal-clear briefing document + task list.
+
+⸻
+
+Would you also like me to prepare a sample database schema (showing the main tables and their key fields)?
+(That would really help your developer set up the database cleanly without back-and-forth.)
+If yes, I’ll do it next!
