@@ -114,18 +114,15 @@ const Layout = ({ children }: LayoutProps) => {
                   key={item.href} 
                   href={item.href}
                   onClick={() => setActiveTab(item.href)}
+                  className={cn(
+                    "whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm flex items-center",
+                    activeTab === item.href
+                      ? "border-primary-500 text-primary-600"
+                      : "border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300"
+                  )}
                 >
-                  <a
-                    className={cn(
-                      "whitespace-nowrap py-4 px-1 border-b-2 font-medium text-sm flex items-center",
-                      activeTab === item.href
-                        ? "border-primary-500 text-primary-600"
-                        : "border-transparent text-gray-500 hover:text-gray-700 hover:border-gray-300"
-                    )}
-                  >
-                    <span className="mr-2">{item.icon}</span>
-                    {item.title}
-                  </a>
+                  <span className="mr-2">{item.icon}</span>
+                  {item.title}
                 </Link>
               ))}
             </nav>

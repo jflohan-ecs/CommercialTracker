@@ -146,7 +146,7 @@ const FileUpload = ({
                 className="flex items-center justify-between bg-white p-2 rounded-md border border-gray-200"
               >
                 <div className="flex items-center overflow-hidden">
-                  <FileIcon className="h-4 w-4 text-primary-500 flex-shrink-0 mr-2" />
+                  <File className="h-4 w-4 text-primary-500 flex-shrink-0 mr-2" />
                   <span className="text-sm truncate">{file.name}</span>
                 </div>
                 <button
@@ -154,7 +154,7 @@ const FileUpload = ({
                   onClick={(e) => removeFile(index, e)}
                   className="p-1 hover:bg-gray-100 rounded-full"
                 >
-                  <XIcon className="h-4 w-4 text-gray-500" />
+                  <X className="h-4 w-4 text-gray-500" />
                 </button>
               </div>
             ))}
