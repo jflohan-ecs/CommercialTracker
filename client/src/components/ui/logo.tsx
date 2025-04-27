@@ -57,13 +57,13 @@ const Logo = ({ className, size = "md" }: LogoProps) => {
           "font-bold text-primary-500",
           size === "sm" ? "text-lg" : size === "md" ? "text-xl" : "text-2xl"
         )}>
-          NEC4 AFP Analysis
+          NEC4 AfP Analyser
         </h1>
         <p className={cn(
           "text-primary-100",
           size === "sm" ? "text-xs" : size === "md" ? "text-sm" : "text-base"
         )}>
-          Integrated Project Delivery
+          Effectus CS
         </p>
       </div>
     </div>

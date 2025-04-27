@@ -327,7 +327,7 @@ const AuthPage = () => {
       {/* Right side - Hero banner */}
       <div className="hidden md:flex md:w-1/2 bg-primary-500 text-white p-8 flex-col justify-center">
         <div className="max-w-lg mx-auto">
-          <h1 className="text-4xl font-bold mb-6">NEC4 AFP Analysis Portal</h1>
+          <h1 className="text-4xl font-bold mb-6">NEC4 AfP Analyser Portal</h1>
           <h2 className="text-2xl font-semibold mb-4">Intelligent Commercial Management</h2>
           
           <p className="mb-6 text-primary-100">

@@ -138,7 +138,7 @@ const Layout = ({ children }: LayoutProps) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
           <div className="flex items-center justify-between">
             <div className="text-sm text-gray-500">
-              &copy; {new Date().getFullYear()} Integrated Project Delivery Ltd. All rights reserved.
+              &copy; {new Date().getFullYear()} Effectus CS Ltd. All rights reserved.
             </div>
             <div className="flex space-x-4 text-sm text-gray-500">
               <a href="#" className="hover:text-gray-700">Terms</a>
