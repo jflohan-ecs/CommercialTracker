@@ -17,13 +17,7 @@ const Logo = ({ className, size = "md" }: LogoProps) => {
 
   return (
     <div className={cn("flex flex-col items-center", className)}>
-      {/* Effectus Logo */}
-      <img 
-        src={effectusLogoPath} 
-        alt="Effectus Logo" 
-        className={cn("w-auto mb-2", sizeClasses[size])}
-      />
-      <div className="text-center">
+      <div className="text-center mb-2">
         <h1 className={cn(
           "font-bold text-primary-500",
           size === "sm" ? "text-lg" : size === "md" ? "text-xl" : "text-2xl"
@@ -31,6 +25,12 @@ const Logo = ({ className, size = "md" }: LogoProps) => {
           NEC4 AfP Analyser
         </h1>
       </div>
+      {/* Effectus Logo */}
+      <img 
+        src={effectusLogoPath} 
+        alt="Effectus Logo" 
+        className={cn("w-auto", sizeClasses[size])}
+      />
     </div>
   );
 };

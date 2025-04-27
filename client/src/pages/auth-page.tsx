@@ -74,8 +74,7 @@ const AuthPage = () => {
       <div className="w-full md:w-1/2 flex items-center justify-center p-8">
         <div className="w-full max-w-md">
           <div className="mb-8">
-            <h1 className="text-2xl font-bold text-primary-500">Sign In</h1>
-            <p className="text-gray-500">Access your account</p>
+            <Logo size="lg" />
           </div>
 
           <Tabs 
